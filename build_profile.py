@@ -2,7 +2,7 @@ import json
 import os
 import re
 import xml.etree.ElementTree as ET
-from PIL import Image, ImageOps
+from PIL import Image, ImageEnhance, ImageOps
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(ROOT, "PROFILE", "github_data.json")
@@ -100,15 +100,18 @@ def load_avatar_grid(path, size=40):
     img = Image.open(path)
     img = ImageOps.exif_transpose(img).convert("L")
     w, h = img.size
-    side = min(w, h)
-    left = (w - side) // 2
-    top = max(0, int((h - side) * 0.25))
+    side = int(min(w, h) * 0.84)
+    left = max(0, int(w * 0.08))
+    top = max(0, int(h * 0.11))
+    if left + side > w:
+        left = w - side
     if top + side > h:
         top = h - side
     img = img.crop((left, top, left + side, top + side))
-    img = ImageOps.autocontrast(img, cutoff=2)
+    img = ImageOps.autocontrast(img, cutoff=3)
+    img = ImageEnhance.Sharpness(img).enhance(1.6)
     img = img.resize((size, size), Image.Resampling.LANCZOS)
-    pixels = list(img.getdata())
+    pixels = list(img.get_flattened_data() if hasattr(img, "get_flattened_data") else img.getdata())
     # Map darker pixels -> higher density levels (6 = darkest, 1 = lightest), outer 1px border subtle or shaded
     grid = []
     for r in range(size):

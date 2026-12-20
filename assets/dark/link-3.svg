@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 92" role="img" aria-label="Email link">
+  <style>
+    .lnk_dark_3_ico { transform-box: fill-box; transform-origin: center; animation: lnk_dark_3_p 11s ease-in-out infinite; animation-delay: 0.30s; }
+    @keyframes lnk_dark_3_p {
+      0% { opacity: 1; transform: scale(1); }
+      6% { opacity: 0.2; transform: scale(0.75); }
+      18%, 90% { opacity: 1; transform: scale(1); }
+      97% { opacity: 0.2; transform: scale(0.75); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; } }
+  </style>
+  <rect x="0.75" y="0.75" width="298.5" height="90.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <g class="lnk_dark_3_ico">
+    <rect x="18" y="20" width="52" height="52" rx="11" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+    <g transform="translate(31.0 33.0) scale(1.0833)" fill="none" stroke="#E1141A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.2 8.5-6.2"/></g>
+  </g>
+  <text x="84" y="42" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" fill="#FBF3EC">Email</text>
+  <text x="84" y="64" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#A98F8B">sreehaasbvs@gmail.com</text>
+</svg>

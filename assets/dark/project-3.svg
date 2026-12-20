@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 200" role="img" aria-label="Project lab_dsa">
+  <style>
+    .prj_dark_3_sq { transform-box: fill-box; transform-origin: center; animation: prj_dark_3_p 11s ease-in-out infinite; }
+    @keyframes prj_dark_3_p {
+      0% { opacity: 1; transform: scale(1); }
+      6% { opacity: 0.12; transform: scale(0.35); }
+      18%, 90% { opacity: 1; transform: scale(1); }
+      97% { opacity: 0.12; transform: scale(0.35); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; } }
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="198.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <rect class="prj_dark_3_sq" style="animation-delay:0.24s" x="28" y="28" width="11" height="11" rx="2.5" fill="#24100F"/><rect class="prj_dark_3_sq" style="animation-delay:0.30s" x="44" y="28" width="11" height="11" rx="2.5" fill="#5A0D12"/><rect class="prj_dark_3_sq" style="animation-delay:0.36s" x="60" y="28" width="11" height="11" rx="2.5" fill="#9A1218"/><rect class="prj_dark_3_sq" style="animation-delay:0.42s" x="76" y="28" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="prj_dark_3_sq" style="animation-delay:0.48s" x="92" y="28" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+  <g><rect x="506" y="24" width="96" height="20" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="554.0" y="37.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#A98F8B">Public repo</text></g>
+  <text x="28" y="82" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700" fill="#FBF3EC">lab_dsa</text>
+  <text x="28" y="114" font-family="JetBrains Mono, monospace" font-size="13" fill="#A98F8B">Weekly Data Structures &amp; Algorithms implementations in Python.</text>
+  <circle cx="35" cy="160" r="6" fill="#E1141A"/>
+  <text x="50" y="164" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#FBF3EC">Python</text>
+  <g><rect x="168" y="148" width="42" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="189.0" y="164" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#A98F8B">#dsa</text></g><g><rect x="218" y="148" width="99" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="267.5" y="164" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#A98F8B">#linked-list</text></g><g><rect x="325" y="148" width="63" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="356.5" y="164" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#A98F8B">#python</text></g>
+</svg>

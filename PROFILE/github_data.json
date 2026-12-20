@@ -1,0 +1,3072 @@
+{
+  "user": {
+    "login": "sreehaasbvs-rgb",
+    "id": 229725057,
+    "node_id": "U_kgDODbFTgQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/229725057?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/sreehaasbvs-rgb",
+    "html_url": "https://github.com/sreehaasbvs-rgb",
+    "followers_url": "https://api.github.com/users/sreehaasbvs-rgb/followers",
+    "following_url": "https://api.github.com/users/sreehaasbvs-rgb/following{/other_user}",
+    "gists_url": "https://api.github.com/users/sreehaasbvs-rgb/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/sreehaasbvs-rgb/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/sreehaasbvs-rgb/subscriptions",
+    "organizations_url": "https://api.github.com/users/sreehaasbvs-rgb/orgs",
+    "repos_url": "https://api.github.com/users/sreehaasbvs-rgb/repos",
+    "events_url": "https://api.github.com/users/sreehaasbvs-rgb/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/sreehaasbvs-rgb/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false,
+    "name": "BALIVADA VENKATA SATYA SREEHAAS",
+    "company": null,
+    "blog": "",
+    "location": "India",
+    "email": null,
+    "hireable": null,
+    "bio": null,
+    "twitter_username": null,
+    "public_repos": 13,
+    "public_gists": 0,
+    "followers": 6,
+    "following": 7,
+    "created_at": "2025-09-01T08:44:51Z",
+    "updated_at": "2026-12-20T05:19:31Z"
+  },
+  "profile_extras": {
+    "pinned": [
+      "User-Interface-Designing-Project",
+      "my_python_project",
+      "Game-using-java",
+      "self-intro",
+      "tictactoe",
+      "task"
+    ],
+    "socials": []
+  },
+  "repos": [
+    {
+      "name": "sreehaasbvs-rgb",
+      "html_url": "https://github.com/sreehaasbvs-rgb/sreehaasbvs-rgb",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-20T05:19:27Z",
+      "updated_at": "2026-12-20T05:19:30Z",
+      "pushed_at": "2026-12-20T05:30:08Z",
+      "default_branch": "main",
+      "languages": {},
+      "files": [
+        "PROFILE/avatar.jpeg",
+        "README.md"
+      ],
+      "commits": [
+        {
+          "sha": "3c42336",
+          "message": "Add files via upload",
+          "date": "2026-12-20T05:30:07Z"
+        },
+        {
+          "sha": "edf8c71",
+          "message": "Initial commit",
+          "date": "2026-12-20T05:19:29Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "## Hi there \ud83d\udc4b\n\n<!--\n**sreehaasbvs-rgb/sreehaasbvs-rgb** is a \u2728 _special_ \u2728 repository because its `README.md` (this file) appears on your GitHub profile.\n\nHere are some ideas to get you started:\n\n- \ud83d\udd2d I\u2019m currently working on ...\n- \ud83c\udf31 I\u2019m currently learning ...\n- \ud83d\udc6f I\u2019m looking to collaborate on ...\n- \ud83e\udd14 I\u2019m looking for help with ...\n- \ud83d\udcac Ask me about ...\n- \ud83d\udceb How to reach me: ...\n- \ud83d\ude04 Pronouns: ...\n- \u26a1 Fun fact: ...\n-->\n"
+      }
+    },
+    {
+      "name": "BriefReady",
+      "html_url": "https://github.com/sreehaasbvs-rgb/BriefReady",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-12T18:24:34Z",
+      "updated_at": "2026-12-12T18:26:08Z",
+      "pushed_at": "2026-12-12T18:31:46Z",
+      "default_branch": "main",
+      "languages": {
+        "JavaScript": 1134842,
+        "Python": 926962,
+        "CSS": 16709,
+        "HTML": 719
+      },
+      "files": [
+        ".gitignore",
+        "README.md",
+        "backend/.env.example",
+        "backend/app/__init__.py",
+        "backend/app/api/__init__.py",
+        "backend/app/api/routes/__init__.py",
+        "backend/app/api/routes/auth.py",
+        "backend/app/api/routes/forms.py",
+        "backend/app/api/routes/projects.py",
+        "backend/app/api/routes/public_forms.py",
+        "backend/app/api/routes/questions.py",
+        "backend/app/classification/__init__.py",
+        "backend/app/classification/classifier.py",
+        "backend/app/core/__init__.py",
+        "backend/app/core/security.py",
+        "backend/app/database/__init__.py",
+        "backend/app/database/repository.py",
+        "backend/app/database/session.py",
+        "backend/app/extraction/__init__.py",
+        "backend/app/extraction/conflicts.py",
+        "backend/app/extraction/extractor.py",
+        "backend/app/extraction/missing_info.py",
+        "backend/app/forms/__init__.py",
+        "backend/app/forms/form_generator.py",
+        "backend/app/forms/link_service.py",
+        "backend/app/forms/response_service.py",
+        "backend/app/generation/__init__.py",
+        "backend/app/generation/question_generator.py",
+        "backend/app/main.py",
+        "backend/app/models/__init__.py",
+        "backend/app/models/project.py",
+        "backend/app/nlp/__init__.py",
+        "backend/app/nlp/indian_languages.py",
+        "backend/app/nlp/localization.py",
+        "backend/app/nlp/multilingual.py",
+        "backend/app/nlp/preprocessing.py",
+        "backend/app/nlp/reply_analysis.py",
+        "backend/app/nlp/report_translations.py",
+        "backend/app/schemas/__init__.py",
+        "backend/app/schemas/project.py",
+        "backend/app/services/__init__.py",
+        "backend/app/services/analysis_service.py",
+        "backend/app/services/impact_service.py",
+        "backend/app/services/reanalysis_service.py",
+        "backend/app/services/report_service.py",
+        "backend/app/validation/__init__.py",
+        "backend/app/validation/validator.py",
+        "backend/requirements.txt",
+        "backend/tests/__init__.py",
+        "backend/tests/eval_dataset.py",
+        "backend/tests/test_ai_quality_evaluation.py",
+        "backend/tests/test_analysis_pipeline.py",
+        "backend/tests/test_auth.py",
+        "backend/tests/test_cafe_workflow_and_regressions.py",
+        "backend/tests/test_classification.py",
+        "backend/tests/test_client_friendly_questions.py",
+        "backend/tests/test_client_responses.py",
+        "backend/tests/test_college_tenglish_regression.py",
+        "backend/tests/test_conditional_evasive_replies.py",
+        "backend/tests/test_database.py",
+        "backend/tests/test_e2e_complete_workflow.py",
+        "backend/tests/test_end_to_end_workflow.py",
+        "backend/tests/test_execution_report.py",
+        "backend/tests/test_extraction.py",
+        "backend/tests/test_forms.py",
+        "backend/tests/test_indian_22_languages.py",
+        "backend/tests/test_missing_info.py",
+        "backend/tests/test_mixed_chat_and_reanalysis_fixes.py",
+        "backend/tests/test_multilingual_app.py",
+        "backend/tests/test_multilingual_chat.py",
+        "backend/tests/test_multilingual_gap_suppression.py",
+        "backend/tests/test_post_approval_impact.py",
+        "backend/tests/test_preprocessing.py",
+        "backend/tests/test_question_generation.py",
+        "backend/tests/test_question_review.py",
+        "backend/tests/test_reanalysis.py",
+        "backend/tests/test_shareable_links.py",
+        "backend/tests/test_three_axis_multilingual.py",
+        "backend/tests/test_user_projects.py",
+        "backend/tests/test_validation.py",
+        "backend/tests/test_vayu_chain_regressions.py",
+        "frontend/.env.example",
+        "frontend/.gitignore",
+        "frontend/index.html",
+        "frontend/package-lock.json",
+        "frontend/package.json",
+        "frontend/scripts/verifyI18n.mjs",
+        "frontend/src/App.jsx",
+        "frontend/src/api/client.js",
+        "frontend/src/components/auth/AuthShowcasePanel.jsx",
+        "frontend/src/components/auth/LanguageSelectorPopover.jsx",
+        "frontend/src/components/common/BrandedLoader.jsx",
+        "frontend/src/components/common/ErrorBanner.jsx",
+        "frontend/src/components/common/ProtectedRoute.jsx",
+        "frontend/src/components/common/SkeletonBlock.jsx",
+        "frontend/src/components/common/StatusBadge.jsx",
+        "frontend/src/components/motion/MotionPrimitives.jsx",
+        "frontend/src/components/visuals/AmbientBackground.jsx",
+        "frontend/src/context/AuthContext.jsx",
+        "frontend/src/context/LanguageContext.jsx",
+        "frontend/src/hooks/useProjectSession.js",
+        "frontend/src/i18n/appTranslations.js",
+        "frontend/src/i18n/appTranslationsGroup1.js",
+        "frontend/src/i18n/appTranslationsGroup2.js",
+        "frontend/src/i18n/appTranslationsGroup3.js",
+        "frontend/src/i18n/authTranslations.js",
+        "frontend/src/i18n/extraUiTranslations.js",
+        "frontend/src/i18n/impactTranslations.js",
+        "frontend/src/i18n/languages.js",
+        "frontend/src/i18n/localizeQuestion.js",
+        "frontend/src/i18n/localizeQuestionDataGroup1.js",
+        "frontend/src/i18n/localizeQuestionDataGroup2.js",
+        "frontend/src/i18n/translations.js",
+        "frontend/src/layouts/WorkspaceLayout.jsx",
+        "frontend/src/main.jsx",
+        "frontend/src/pages/AnalysisDashboardPage.jsx",
+        "frontend/src/pages/ClientResponsesPage.jsx",
+        "frontend/src/pages/ExecutionReportPage.jsx",
+        "frontend/src/pages/FormGenerationPage.jsx",
+        "frontend/src/pages/LandingPage.jsx",
+        "frontend/src/pages/LanguageSelectPage.jsx",
+        "frontend/src/pages/LoginPage.jsx",
+        "frontend/src/pages/NotFoundPage.jsx",
+        "frontend/src/pages/ProfilePage.jsx",
+        "frontend/src/pages/ProjectsDashboardPage.jsx",
+        "frontend/src/pages/PublicClientFormPage.jsx",
+        "frontend/src/pages/QuestionEditorPage.jsx",
+        "frontend/src/pages/ReanalysisPage.jsx",
+        "frontend/src/pages/RequirementReviewPage.jsx",
+        "frontend/src/pages/SignupPage.jsx",
+        "frontend/src/pages/WorkspacePage.jsx",
+        "frontend/src/styles/global.css",
+        "frontend/src/styles/tokens.css",
+        "frontend/vercel.json",
+        "frontend/vite.config.js"
+      ],
+      "commits": [
+        {
+          "sha": "e4b5199",
+          "message": "Remove tracked SQLite database and ignore all db files",
+          "date": "2026-12-12T18:30:35Z"
+        },
+        {
+          "sha": "3f7746a",
+          "message": "Add Team Contributions section to README",
+          "date": "2026-12-12T17:41:08Z"
+        },
+        {
+          "sha": "6cadb16",
+          "message": "Add Judge/Demo Access card, startup demo seeding, and clone-and-run README",
+          "date": "2026-12-12T17:36:24Z"
+        },
+        {
+          "sha": "a681f89",
+          "message": "Improve NLP conflict/conditional detection, 23-language UI, impact tracking, and report cleanup",
+          "date": "2026-12-12T17:15:30Z"
+        },
+        {
+          "sha": "c101260",
+          "message": "feat: improve multilingual reports and reply analysis",
+          "date": "2026-12-12T10:23:16Z"
+        },
+        {
+          "sha": "4eeca8f",
+          "message": "Complete multilingual report localization and output language switching",
+          "date": "2026-12-12T09:18:55Z"
+        },
+        {
+          "sha": "3e83847",
+          "message": "Add multilingual understanding and reply detection",
+          "date": "2026-12-12T08:16:18Z"
+        },
+        {
+          "sha": "bc53aed",
+          "message": "Complete multilingual localization and UI improvements",
+          "date": "2026-12-12T07:24:22Z"
+        },
+        {
+          "sha": "eeae3d3",
+          "message": "Implement multilingual localization and improve language selection",
+          "date": "2026-12-12T06:39:47Z"
+        },
+        {
+          "sha": "aca2650",
+          "message": "Merge remote-tracking branch 'origin/main'",
+          "date": "2026-12-12T05:42:04Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "<div align=\"center\">\n\n# BriefReady\n\n### *From Ambiguity to Execution: Deterministic Requirement Intelligence & Client Clarification*\n\n[![React 19](https://img.shields.io/badge/React-19-0E5A54?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)\n[![Vite 6](https://img.shields.io/badge/Vite-6-0E5A54?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)\n[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-0E5A54?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)\n[![SQLAlchemy 2](https://img.shields.io/badge/SQLAlchemy-2-E77B5B?style=for-the-badge&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)\n[![23 Languages](https://img.shields.io/badge/Localization-23_Languages-E77B5B?style=for-the-badge)](#core-features)\n\n**AI-assisted deterministic requirement intelligence, evidence-locked brief auditing, zero-login client clarification in 23 languages, and execution report generation.**\n\nBuilt by **Team GLITCH** \u2014 **Sreehaas BVS** & **Laasya Nidhi P**\n\n</div>\n\n---\n\n## Table of Contents\n\n- [1. Overview & Judge Demo Access](#1-overview--judge-demo-access)\n- [2. Core Features](#2-core-features)\n- [3. Post-Round 2 Improvements](#3-post-round-2-improvements)\n- [4. Architecture & Tech Stack](#4-architecture--tech-stack)\n- [5. Local Setup & Running Instructions](#5-local-setup--running-instructions)\n- [6. Running Automated Tests](#6-running-automated-tests)\n- [7. Product Roadmap](#7-product-roadmap)\n- [8. Team Contributions](#8-team-contributions)\n\n---\n\n## 1. Overview & Judge Demo Access\n\n**BriefReady** helps freelancers, software agencies, and engineering teams turn unstructured, multi-speaker client briefs (WhatsApp/Slack chat threads, call notes, or mixed-language messages) into **verified, quote-grounded requirements**, **prioritized clarification workflows**, and **execution-ready project reports**\u2014without hallucinating unstated scope.\n\n### Judge / Demo Access\n\nThe FastAPI backend automatically seeds the demo account on startup (`ensure_demo_user`), and the Login page includes a dedicated **Judge / Demo Access** card with one-click credential filling (`Fill Demo Credentials`) and instant demo sign-in (`Continue with Live Demo Account`):\n\n| Credential | Value |\n| :--- | :--- |\n| **Email** | `demo@briefready.ai` |\n| **Password** | `Demo@1234` |\n\n- **Live Frontend:** [https://brief-ready-web-one.vercel.app](https://brief-ready-web-one.vercel.app)\n- **Live Backend API:** [https://brief-ready-ten.vercel.app](https://brief-ready-ten.vercel.app)\n\n---\n\n## 2. Core Features\n\n- **7-Step Guided Workspace (`Overview` \u2192 `Requirements` \u2192 `Questions` \u2192 `Client Form` \u2192 `Responses` \u2192 `Reanalysis` \u2192 `Execution Report`):**\n  1. **Overview:** Submit raw project briefs with independent input-language auto-detection and output-language selection.\n  2. **Requirements:** Review extracted requirements categorized into `Functional`, `Non-functional`, `UI/UX`, `Technical`, `Infrastructure`, `Business`, `Constraint`, and `Unclear`, with validation statuses (`Supported`, `Needs Review`, `Confirmed`, `Unsupported`), source quotes, and **post-approval impact tracking**.\n  3. **Questions:** Curate prioritized (`High` / `Medium` / `Low`) clarification questions with approve/reject controls, inline editing, priority reordering, and custom question creation.\n  4. **Client Form:** Generate a dynamic clarification form and public zero-login shareable link (`/client-form/:token`).\n  5. **Responses:** Review submitted client answers, selected choices, and additional notes.\n  6. **Reanalysis:** Run semantic post-clarification reanalysis comparing initial requirements against confirmed client replies while separating resolved decisions from unresolved gaps.\n  7. **Execution Report:** Generate a structured blueprint covering Project Overview, Confirmed Features, Functional Specs, UI/UX Specs, Technical & Infrastructure Requirements, Deliverables, Grouped Development Tasks (`T-01`+), Dependencies & Constra",
+        "backend/requirements.txt": "annotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nclick==8.5.1\ncolorama==0.4.6\nfastapi==0.165.1\nh11==0.16.0\nhttpcore2==2.18.0\nhttpx2==2.18.0\nidna==3.21\niniconfig==2.3.1\nopentelemetry-api==1.46.0\npackaging==26.4\npluggy==1.7.0\npydantic==2.14.4\npydantic_core==2.50.5\nPygments==2.21.0\npytest==9.2.0\nSQLAlchemy==2.1.9\nstarlette==1.10.0\ntruststore==0.10.5\ntyping-inspection==0.4.5\ntyping_extensions==4.16.0\nuvicorn==0.55.0\n",
+        "frontend/package.json": "{\n  \"name\": \"briefready-frontend\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"vite build\",\n    \"preview\": \"vite preview\",\n    \"verify:i18n\": \"node scripts/verifyI18n.mjs\"\n  },\n  \"dependencies\": {\n    \"framer-motion\": \"^12.0.0\",\n    \"gsap\": \"^3.12.7\",\n    \"lucide-react\": \"^0.475.0\",\n    \"react\": \"^19.0.0\",\n    \"react-dom\": \"^19.0.0\",\n    \"react-router-dom\": \"^7.2.0\"\n  },\n  \"devDependencies\": {\n    \"@vitejs/plugin-react\": \"^4.3.4\",\n    \"vite\": \"^6.1.0\"\n  }\n}\n",
+        "frontend/vite.config.js": "import { defineConfig } from 'vite';\nimport react from '@vitejs/plugin-react';\n\nexport default defineConfig({\n  plugins: [react()],\n  server: {\n    port: 5173,\n    strictPort: true,\n  },\n  build: {\n    rollupOptions: {\n      output: {\n        manualChunks: {\n          vendor: ['react', 'react-dom', 'react-router-dom'],\n          motion: ['framer-motion'],\n          gsap: ['gsap'],\n        },\n      },\n    },\n  },\n});\n"
+      }
+    },
+    {
+      "name": "Brief-Ready",
+      "html_url": "https://github.com/sreehaasbvs-rgb/Brief-Ready",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-12T17:13:35Z",
+      "updated_at": "2026-12-12T17:16:36Z",
+      "pushed_at": "2026-12-12T17:42:08Z",
+      "default_branch": "main",
+      "languages": {
+        "JavaScript": 1134842,
+        "Python": 926962,
+        "CSS": 16709,
+        "HTML": 719
+      },
+      "files": [
+        ".gitignore",
+        "README.md",
+        "backend/.env.example",
+        "backend/app/__init__.py",
+        "backend/app/api/__init__.py",
+        "backend/app/api/routes/__init__.py",
+        "backend/app/api/routes/auth.py",
+        "backend/app/api/routes/forms.py",
+        "backend/app/api/routes/projects.py",
+        "backend/app/api/routes/public_forms.py",
+        "backend/app/api/routes/questions.py",
+        "backend/app/classification/__init__.py",
+        "backend/app/classification/classifier.py",
+        "backend/app/core/__init__.py",
+        "backend/app/core/security.py",
+        "backend/app/database/__init__.py",
+        "backend/app/database/repository.py",
+        "backend/app/database/session.py",
+        "backend/app/extraction/__init__.py",
+        "backend/app/extraction/conflicts.py",
+        "backend/app/extraction/extractor.py",
+        "backend/app/extraction/missing_info.py",
+        "backend/app/forms/__init__.py",
+        "backend/app/forms/form_generator.py",
+        "backend/app/forms/link_service.py",
+        "backend/app/forms/response_service.py",
+        "backend/app/generation/__init__.py",
+        "backend/app/generation/question_generator.py",
+        "backend/app/main.py",
+        "backend/app/models/__init__.py",
+        "backend/app/models/project.py",
+        "backend/app/nlp/__init__.py",
+        "backend/app/nlp/indian_languages.py",
+        "backend/app/nlp/localization.py",
+        "backend/app/nlp/multilingual.py",
+        "backend/app/nlp/preprocessing.py",
+        "backend/app/nlp/reply_analysis.py",
+        "backend/app/nlp/report_translations.py",
+        "backend/app/schemas/__init__.py",
+        "backend/app/schemas/project.py",
+        "backend/app/services/__init__.py",
+        "backend/app/services/analysis_service.py",
+        "backend/app/services/impact_service.py",
+        "backend/app/services/reanalysis_service.py",
+        "backend/app/services/report_service.py",
+        "backend/app/validation/__init__.py",
+        "backend/app/validation/validator.py",
+        "backend/requirements.txt",
+        "backend/tests/__init__.py",
+        "backend/tests/eval_dataset.py",
+        "backend/tests/test_ai_quality_evaluation.py",
+        "backend/tests/test_analysis_pipeline.py",
+        "backend/tests/test_auth.py",
+        "backend/tests/test_cafe_workflow_and_regressions.py",
+        "backend/tests/test_classification.py",
+        "backend/tests/test_client_friendly_questions.py",
+        "backend/tests/test_client_responses.py",
+        "backend/tests/test_college_tenglish_regression.py",
+        "backend/tests/test_conditional_evasive_replies.py",
+        "backend/tests/test_database.py",
+        "backend/tests/test_e2e_complete_workflow.py",
+        "backend/tests/test_end_to_end_workflow.py",
+        "backend/tests/test_execution_report.py",
+        "backend/tests/test_extraction.py",
+        "backend/tests/test_forms.py",
+        "backend/tests/test_indian_22_languages.py",
+        "backend/tests/test_missing_info.py",
+        "backend/tests/test_mixed_chat_and_reanalysis_fixes.py",
+        "backend/tests/test_multilingual_app.py",
+        "backend/tests/test_multilingual_chat.py",
+        "backend/tests/test_multilingual_gap_suppression.py",
+        "backend/tests/test_post_approval_impact.py",
+        "backend/tests/test_preprocessing.py",
+        "backend/tests/test_question_generation.py",
+        "backend/tests/test_question_review.py",
+        "backend/tests/test_reanalysis.py",
+        "backend/tests/test_shareable_links.py",
+        "backend/tests/test_three_axis_multilingual.py",
+        "backend/tests/test_user_projects.py",
+        "backend/tests/test_validation.py",
+        "backend/tests/test_vayu_chain_regressions.py",
+        "briefready.db",
+        "frontend/.env.example",
+        "frontend/.gitignore",
+        "frontend/index.html",
+        "frontend/package-lock.json",
+        "frontend/package.json",
+        "frontend/scripts/verifyI18n.mjs",
+        "frontend/src/App.jsx",
+        "frontend/src/api/client.js",
+        "frontend/src/components/auth/AuthShowcasePanel.jsx",
+        "frontend/src/components/auth/LanguageSelectorPopover.jsx",
+        "frontend/src/components/common/BrandedLoader.jsx",
+        "frontend/src/components/common/ErrorBanner.jsx",
+        "frontend/src/components/common/ProtectedRoute.jsx",
+        "frontend/src/components/common/SkeletonBlock.jsx",
+        "frontend/src/components/common/StatusBadge.jsx",
+        "frontend/src/components/motion/MotionPrimitives.jsx",
+        "frontend/src/components/visuals/AmbientBackground.jsx",
+        "frontend/src/context/AuthContext.jsx",
+        "frontend/src/context/LanguageContext.jsx",
+        "frontend/src/hooks/useProjectSession.js",
+        "frontend/src/i18n/appTranslations.js",
+        "frontend/src/i18n/appTranslationsGroup1.js",
+        "frontend/src/i18n/appTranslationsGroup2.js",
+        "frontend/src/i18n/appTranslationsGroup3.js",
+        "frontend/src/i18n/authTranslations.js",
+        "frontend/src/i18n/extraUiTranslations.js",
+        "frontend/src/i18n/impactTranslations.js",
+        "frontend/src/i18n/languages.js",
+        "frontend/src/i18n/localizeQuestion.js",
+        "frontend/src/i18n/localizeQuestionDataGroup1.js",
+        "frontend/src/i18n/localizeQuestionDataGroup2.js",
+        "frontend/src/i18n/translations.js",
+        "frontend/src/layouts/WorkspaceLayout.jsx",
+        "frontend/src/main.jsx",
+        "frontend/src/pages/AnalysisDashboardPage.jsx",
+        "frontend/src/pages/ClientResponsesPage.jsx",
+        "frontend/src/pages/ExecutionReportPage.jsx",
+        "frontend/src/pages/FormGenerationPage.jsx",
+        "frontend/src/pages/LandingPage.jsx",
+        "frontend/src/pages/LanguageSelectPage.jsx",
+        "frontend/src/pages/LoginPage.jsx",
+        "frontend/src/pages/NotFoundPage.jsx",
+        "frontend/src/pages/ProfilePage.jsx",
+        "frontend/src/pages/ProjectsDashboardPage.jsx",
+        "frontend/src/pages/PublicClientFormPage.jsx",
+        "frontend/src/pages/QuestionEditorPage.jsx",
+        "frontend/src/pages/ReanalysisPage.jsx",
+        "frontend/src/pages/RequirementReviewPage.jsx",
+        "frontend/src/pages/SignupPage.jsx",
+        "frontend/src/pages/WorkspacePage.jsx",
+        "frontend/src/styles/global.css",
+        "frontend/src/styles/tokens.css",
+        "frontend/vercel.json",
+        "frontend/vite.config.js"
+      ],
+      "commits": [
+        {
+          "sha": "9f80f41",
+          "message": "Add Team Contributions section to README",
+          "date": "2026-12-12T17:41:08Z"
+        },
+        {
+          "sha": "5680dc2",
+          "message": "Add Judge/Demo Access card, startup demo seeding, and clone-and-run README",
+          "date": "2026-12-12T17:36:24Z"
+        },
+        {
+          "sha": "468301e",
+          "message": "Improve NLP conflict/conditional detection, 23-language UI, impact tracking, and report cleanup",
+          "date": "2026-12-12T17:15:30Z"
+        },
+        {
+          "sha": "8dcfba1",
+          "message": "feat: improve multilingual reports and reply analysis",
+          "date": "2026-12-12T10:23:16Z"
+        },
+        {
+          "sha": "141e05a",
+          "message": "Complete multilingual report localization and output language switching",
+          "date": "2026-12-11T18:17:21Z"
+        },
+        {
+          "sha": "de9cfe6",
+          "message": "Add multilingual understanding and reply detection",
+          "date": "2026-12-11T12:18:49Z"
+        },
+        {
+          "sha": "237051f",
+          "message": "Complete multilingual localization and UI improvements",
+          "date": "2026-12-11T10:52:12Z"
+        },
+        {
+          "sha": "23d69ad",
+          "message": "Implement multilingual localization and improve language selection",
+          "date": "2026-12-11T10:41:29Z"
+        },
+        {
+          "sha": "1249513",
+          "message": "Merge remote-tracking branch 'origin/main'",
+          "date": "2026-12-11T08:34:11Z"
+        },
+        {
+          "sha": "de3bbb2",
+          "message": "Improve UI design and user experience",
+          "date": "2026-12-11T07:01:20Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "<div align=\"center\">\n\n# BriefReady\n\n### *From Ambiguity to Execution: Deterministic Requirement Intelligence & Client Clarification*\n\n[![React 19](https://img.shields.io/badge/React-19-0E5A54?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)\n[![Vite 6](https://img.shields.io/badge/Vite-6-0E5A54?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)\n[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-0E5A54?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)\n[![SQLAlchemy 2](https://img.shields.io/badge/SQLAlchemy-2-E77B5B?style=for-the-badge&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)\n[![23 Languages](https://img.shields.io/badge/Localization-23_Languages-E77B5B?style=for-the-badge)](#core-features)\n\n**AI-assisted deterministic requirement intelligence, evidence-locked brief auditing, zero-login client clarification in 23 languages, and execution report generation.**\n\nBuilt by **Team GLITCH** \u2014 **Sreehaas BVS** & **Laasya Nidhi P**\n\n</div>\n\n---\n\n## Table of Contents\n\n- [1. Overview & Judge Demo Access](#1-overview--judge-demo-access)\n- [2. Core Features](#2-core-features)\n- [3. Post-Round 2 Improvements](#3-post-round-2-improvements)\n- [4. Architecture & Tech Stack](#4-architecture--tech-stack)\n- [5. Local Setup & Running Instructions](#5-local-setup--running-instructions)\n- [6. Running Automated Tests](#6-running-automated-tests)\n- [7. Product Roadmap](#7-product-roadmap)\n- [8. Team Contributions](#8-team-contributions)\n\n---\n\n## 1. Overview & Judge Demo Access\n\n**BriefReady** helps freelancers, software agencies, and engineering teams turn unstructured, multi-speaker client briefs (WhatsApp/Slack chat threads, call notes, or mixed-language messages) into **verified, quote-grounded requirements**, **prioritized clarification workflows**, and **execution-ready project reports**\u2014without hallucinating unstated scope.\n\n### Judge / Demo Access\n\nThe FastAPI backend automatically seeds the demo account on startup (`ensure_demo_user`), and the Login page includes a dedicated **Judge / Demo Access** card with one-click credential filling (`Fill Demo Credentials`) and instant demo sign-in (`Continue with Live Demo Account`):\n\n| Credential | Value |\n| :--- | :--- |\n| **Email** | `demo@briefready.ai` |\n| **Password** | `Demo@1234` |\n\n- **Live Frontend:** [https://brief-ready-web-one.vercel.app](https://brief-ready-web-one.vercel.app)\n- **Live Backend API:** [https://brief-ready-ten.vercel.app](https://brief-ready-ten.vercel.app)\n\n---\n\n## 2. Core Features\n\n- **7-Step Guided Workspace (`Overview` \u2192 `Requirements` \u2192 `Questions` \u2192 `Client Form` \u2192 `Responses` \u2192 `Reanalysis` \u2192 `Execution Report`):**\n  1. **Overview:** Submit raw project briefs with independent input-language auto-detection and output-language selection.\n  2. **Requirements:** Review extracted requirements categorized into `Functional`, `Non-functional`, `UI/UX`, `Technical`, `Infrastructure`, `Business`, `Constraint`, and `Unclear`, with validation statuses (`Supported`, `Needs Review`, `Confirmed`, `Unsupported`), source quotes, and **post-approval impact tracking**.\n  3. **Questions:** Curate prioritized (`High` / `Medium` / `Low`) clarification questions with approve/reject controls, inline editing, priority reordering, and custom question creation.\n  4. **Client Form:** Generate a dynamic clarification form and public zero-login shareable link (`/client-form/:token`).\n  5. **Responses:** Review submitted client answers, selected choices, and additional notes.\n  6. **Reanalysis:** Run semantic post-clarification reanalysis comparing initial requirements against confirmed client replies while separating resolved decisions from unresolved gaps.\n  7. **Execution Report:** Generate a structured blueprint covering Project Overview, Confirmed Features, Functional Specs, UI/UX Specs, Technical & Infrastructure Requirements, Deliverables, Grouped Development Tasks (`T-01`+), Dependencies & Constra",
+        "backend/requirements.txt": "annotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nclick==8.5.1\ncolorama==0.4.6\nfastapi==0.165.1\nh11==0.16.0\nhttpcore2==2.18.0\nhttpx2==2.18.0\nidna==3.21\niniconfig==2.3.1\nopentelemetry-api==1.46.0\npackaging==26.4\npluggy==1.7.0\npydantic==2.14.4\npydantic_core==2.50.5\nPygments==2.21.0\npytest==9.2.0\nSQLAlchemy==2.1.9\nstarlette==1.10.0\ntruststore==0.10.5\ntyping-inspection==0.4.5\ntyping_extensions==4.16.0\nuvicorn==0.55.0\n",
+        "frontend/package.json": "{\n  \"name\": \"briefready-frontend\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"vite build\",\n    \"preview\": \"vite preview\",\n    \"verify:i18n\": \"node scripts/verifyI18n.mjs\"\n  },\n  \"dependencies\": {\n    \"framer-motion\": \"^12.0.0\",\n    \"gsap\": \"^3.12.7\",\n    \"lucide-react\": \"^0.475.0\",\n    \"react\": \"^19.0.0\",\n    \"react-dom\": \"^19.0.0\",\n    \"react-router-dom\": \"^7.2.0\"\n  },\n  \"devDependencies\": {\n    \"@vitejs/plugin-react\": \"^4.3.4\",\n    \"vite\": \"^6.1.0\"\n  }\n}\n",
+        "frontend/vite.config.js": "import { defineConfig } from 'vite';\nimport react from '@vitejs/plugin-react';\n\nexport default defineConfig({\n  plugins: [react()],\n  server: {\n    port: 5173,\n    strictPort: true,\n  },\n  build: {\n    rollupOptions: {\n      output: {\n        manualChunks: {\n          vendor: ['react', 'react-dom', 'react-router-dom'],\n          motion: ['framer-motion'],\n          gsap: ['gsap'],\n        },\n      },\n    },\n  },\n});\n"
+      }
+    },
+    {
+      "name": "fintech_java",
+      "html_url": "https://github.com/sreehaasbvs-rgb/fintech_java",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-09-13T16:02:03Z",
+      "updated_at": "2026-12-02T14:30:56Z",
+      "pushed_at": "2026-12-03T04:40:17Z",
+      "default_branch": "main",
+      "languages": {},
+      "files": [
+        "README.md",
+        "account management/BudegetManager.class",
+        "account management/FileStorageManager.class",
+        "account management/Main.class",
+        "account management/Transaction.class",
+        "account management/Untitled design (2).mp4",
+        "account management/image_5.png",
+        "account management/profile.class",
+        "account management/readme.md",
+        "transactions/Account.class",
+        "transactions/Main.class",
+        "transactions/Transaction.class",
+        "transactions/TransactionLinkedList.class",
+        "transactions/TransactionNode.class"
+      ],
+      "commits": [
+        {
+          "sha": "2a1efc6",
+          "message": "Update readme.md",
+          "date": "2026-12-03T04:40:16Z"
+        },
+        {
+          "sha": "fed7cc2",
+          "message": "Add files via upload",
+          "date": "2026-12-03T04:32:42Z"
+        },
+        {
+          "sha": "299efbb",
+          "message": "Add files via upload",
+          "date": "2026-12-02T14:38:02Z"
+        },
+        {
+          "sha": "0fdbb5a",
+          "message": "Update readme.md",
+          "date": "2026-12-02T14:35:12Z"
+        },
+        {
+          "sha": "ad4090a",
+          "message": "Create README for FinTech Java CLI Tracker",
+          "date": "2026-12-02T14:28:29Z"
+        },
+        {
+          "sha": "228a00a",
+          "message": "Delete account management/readMe.md",
+          "date": "2026-12-02T14:27:16Z"
+        },
+        {
+          "sha": "9065128",
+          "message": "Create README for FinTech Java CLI application",
+          "date": "2026-12-02T14:26:32Z"
+        },
+        {
+          "sha": "091d69b",
+          "message": "Add files via upload",
+          "date": "2026-12-02T14:24:38Z"
+        },
+        {
+          "sha": "d6d5ff9",
+          "message": "Delete main.md",
+          "date": "2026-09-13T16:13:26Z"
+        },
+        {
+          "sha": "5800389",
+          "message": "Create README.md for FinTech Projects repository",
+          "date": "2026-09-13T16:12:46Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "\n\n````markdown\n# \ud83d\udcb8 FinTech Projects\n\n### Building financial systems. Learning the logic behind them. One project at a time.\n\nWelcome to my **FinTech Projects** repository \u2014 a collection of projects built while exploring the intersection of **Finance, Software Engineering, and Data Structures & Algorithms**.\n\nThis repository is a hands-on journey where I don't just build applications \u2014 I try to understand **why the underlying logic and data structures work the way they do.**\n\n---\n\n## \ud83d\ude80 What You'll Find Here\n\n```text\n                    \ud83d\udcb8 FINTECH\n                        \u2502\n          \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n          \u2502             \u2502             \u2502\n        \ud83c\udfe6 Banking    \ud83d\udcb3 Payments   \ud83d\udcca Finance\n          \u2502             \u2502             \u2502\n          \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n                        \u2502\n                   \ud83d\udcbb SOFTWARE\n                        \u2502\n             \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n             \u2502                     \u2502\n            DSA                   OOP\n             \u2502                     \u2502\n       \u250c\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2510          Java \u2022 Python\n       \u2502     \u2502     \u2502\n     List  Queue  Stack\n       \u2502\n   Searching\n       \u2502\n    Sorting\n````\n\nThe projects in this repository focus on:\n\n* \ud83c\udfe6 Banking & transaction systems\n* \ud83d\udcb3 Payment-related systems\n* \ud83d\udcca Financial data processing\n* \ud83e\udde0 Data Structures & Algorithms\n* \u2615 Java development\n* \ud83d\udc0d Python development\n* \ud83e\udde9 Object-Oriented Programming\n* \ud83c\udfd7\ufe0f Problem solving & system design\n\n---\n\n## \ud83d\udcc2 Projects\n\n| Project                              | Description                                       | Technology |     Status     |\n| :----------------------------------- | :------------------------------------------------ | :--------: | :------------: |\n| \ud83c\udfe6 **Transaction Management System** | DSA-based financial transaction processing system |   \u2615 Java   | \ud83d\udea7 In Progress |\n| \ud83d\udcb3 **Coming Soon**                   | Payment-focused project                           |     TBD    |       \ud83d\udd1c       |\n| \ud83d\udcca **Coming Soon**                   | Financial data project                            |     TBD    |       \ud83d\udd1c       |\n\n> More projects will be added as the journey continues.\n\n---\n\n## \ud83e\udde0 DSA \u00d7 FinTech\n\nOne of the main goals of this repository is to understand **where Data Structures actually make sense in financial systems.**\n\nFor example:\n\n```text\n\ud83d\udd17 Linked List\n       \u2193\nTransaction History\n\n\ud83d\udeb6 Queue\n       \u2193\nPending Transaction Processing\n       \u2193\nFIFO\n\n\ud83d\udcda Stack\n       \u2193\nRecent Transactions\n       \u2193\nLIFO\n\n\ud83d\udd0d Searching\n       \u2193\nFind Transactions\n\n\u26a1 Sorting\n       \u2193\nOrganize Financial Data\n```\n\nInstead of implementing a data structure just for the sake of completing a syllabus, I try to give each one a **real purpose inside the project.**\n\n---\n\n## \ud83d\udee0\ufe0f Tech Stack\n\n### Languages\n\n`Java` `Python`\n\n### Core Concepts\n\n`Data Structures` `Algorithms` `OOP` `Problem Solving`\n\n### Tools\n\n`Git` `GitHub` `IntelliJ IDEA`\n\n---\n\n## \ud83d\udcc8 Current Journey\n\n```text\nJava                 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2591\u2591\u2591\u2591\u2591\u2591  \ud83d\udfe1\nDSA                  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2591\u2591\u2591\u2591\u2591  \ud83d\udfe1\nFinTech Projects     \u2588\u2588\u2588\u2588\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591  \ud83d\udfe1\nBackend Development  \u2588\u2588\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591  \ud83d\udd35\nSystem Design        \u2588\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591\u2591  \ud83d\udd35\n```\n\n\ud83d\udfe2 Completed \u00a0\u00a0 \ud83d\udfe1 In Progress \u00a0\u00a0 \ud83d\udd35 Coming Later\n\n---\n\n## \ud83d\uddfa\ufe0f Roadmap\n\n### \ud83e\udde0 DSA Foundation\n\n* [x] Linked List\n* [x] Queue\n* [ ] Stack\n* [ ] Binary Search\n* [ ] Bubble Sort\n* [ ] Selection Sort\n* [ ] Insertion Sort\n* [ ] Merge Sort\n* [ ] Quick Sort\n\n### \ud83d\udcbb FinTech Development\n\n* [x] Transaction Management System\n* [ ] Multiple Account Support\n* [ ] Advanced Transaction Processing\n* [ ] Persistent Storage\n* [ ] Database Integration\n* [ ] API Development\n* [ ] More FinTech Projects\n\n---\n\n## \ud83c\udfaf The Goal\n\nThe goal isn't to build another collection of basic CRUD applications.\n\nIt's to gradually move from:\n\n```text\nLearn a concept\n      \u2193\nImplement it\n      \u2193\nUse it in a financial problem\n      \u2193\nUnderstand its limitations\n      \u2193\nBuild something better\n```\n\n### From DSA \u2192 Projects \u2192 Products \ud83d\ude80\n\n---\n\n## \ud83c\udf31 Learning Philosophy\n\n> **Don't just learn how to use it. Understand how it works.**\n\nEvery project ",
+        "account management/readme.md": "# CLI Expense & Budget Tracker (`fintech_java / transactions`)\n\n[![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)\n[![Architecture](https://img.shields.io/badge/Architecture-Modular%20OOP-2563EB?style=for-the-badge)]()\n[![Storage](https://img.shields.io/badge/Persistence-CSV%20File%20I%2FO-16A34A?style=for-the-badge)]()\n\nA lightweight, zero-dependency **Command-Line Personal Finance & Budget Management System** built in pure Java. Designed around modular Object-Oriented design, in-memory collection indexing (`ArrayList` & `HashMap`), real-time category threshold alerts, and persistent CSV file storage.\n\n---\n\n## \ud83c\udfa5 Live CLI Demo\n\nhttps://github.com/user-attachments/assets/923697de-378e-432f-9020-04fff101267f\n\n---\n\n## \ud83d\udd0d Step-by-Step Insights (How It Works)\n\nBelow is the dynamic execution flow of the application\u2014from historical data retrieval on startup to the real-time threshold check, O(n) id re-sequencing upon deletion, and safe file persistence.\n\n![Step-by-Step Insights of the Java CLI Budget & Expense Tracker](image_5.png)\n\n---\n\n## Key Features\n\n- **Expense & Income Ledger:** Record categorized financial transactions (`EXPENSE` / `INCOME`) with normalized uppercase categories, custom descriptions, and `java.time.LocalDate` timestamps.\n- **Dynamic ID Re-Indexing:** Deleting any transaction automatically compacts and re-sequences remaining transaction IDs (`1, 2, 3...`) while syncing `Transaction.idCounter` to prevent sequence gaps.\n- **Category Budget Caps & Real-Time Alerts:** Configure monthly spending limits per category and trigger immediate console alerts upon adding expenses:\n  - `[WARNING]` at **80% \u2013 99.9%** budget utilization.\n  - `[ALERT]` at **100%+** budget overrun.\n- **Monthly Financial Summaries:** Generate itemized month/year cash-flow reports displaying total income, total expenses, net balance, and category-by-category budget progress.\n- **Zero-Database CSV Persistence:** Automatically serializes and reloads transactions (`transactions.csv`) and category limits (`budgets.csv`) using buffered file streams (`BufferedReader` / `BufferedWriter`).\n\n---\n\n## Directory Structure\n\n```text\nfintech_java/\n\u2514\u2500\u2500 transactions/\n    \u251c\u2500\u2500 src/\n    \u2502   \u251c\u2500\u2500 Transaction.java         # Domain model with static auto-increment ID & normalized fields\n    \u2502   \u251c\u2500\u2500 BudegetManager.java      # Core business logic, ArrayList/HashMap state & budget alerts\n    \u2502   \u251c\u2500\u2500 FileStorageManager.java  # CSV serialization/deserialization & ID counter synchronization\n    \u2502   \u2514\u2500\u2500 Main.java                # Interactive CLI menu, input validation & auto-save loop\n    \u251c\u2500\u2500 transactions.csv             # Auto-generated persistent ledger of transactions\n    \u251c\u2500\u2500 budgets.csv                  # Auto-generated category spending limits\n    \u251c\u2500\u2500 image_5.png                  # Project Architecture and flow infographic\n    \u2514\u2500\u2500 README.md\n"
+      }
+    },
+    {
+      "name": "lab_dsa",
+      "html_url": "https://github.com/sreehaasbvs-rgb/lab_dsa",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-07-23T09:12:06Z",
+      "updated_at": "2026-11-02T06:30:51Z",
+      "pushed_at": "2026-11-02T06:30:48Z",
+      "default_branch": "main",
+      "languages": {
+        "Python": 63474
+      },
+      "files": [
+        "AV.SC.U4CSE25013.pdf",
+        "README.md",
+        "WEEK 10/1.py",
+        "WEEK 6/1.py",
+        "WEEK 6/2.py",
+        "WEEK 7/1.py",
+        "WEEK 7/2.py",
+        "WEEK 8/1.py",
+        "WEEK 9/1.py",
+        "week1/1.py",
+        "week1/2.py",
+        "week1/3.py",
+        "week1/4.py",
+        "week1/5.py",
+        "week2/1.py",
+        "week2/2.py",
+        "week2/3.py",
+        "week3/1.py",
+        "week3/2.py",
+        "week3/3.py",
+        "week3/4.py",
+        "week3/5.py",
+        "week4/cll.py",
+        "week4/dll.py",
+        "week4/sll.py",
+        "week5/1.py",
+        "week5/2.py"
+      ],
+      "commits": [
+        {
+          "sha": "3e9e0c8",
+          "message": "Revise README with lab details and structure",
+          "date": "2026-11-02T06:30:47Z"
+        },
+        {
+          "sha": "f1c5f2f",
+          "message": "Add files via upload",
+          "date": "2026-11-02T06:26:00Z"
+        },
+        {
+          "sha": "8a530f9",
+          "message": "Delete LA.docx",
+          "date": "2026-11-02T06:24:55Z"
+        },
+        {
+          "sha": "337567e",
+          "message": "Add files via upload",
+          "date": "2026-11-02T06:20:41Z"
+        },
+        {
+          "sha": "40900e2",
+          "message": "Delete week6 directory",
+          "date": "2026-11-02T06:19:57Z"
+        },
+        {
+          "sha": "734c412",
+          "message": "Rename queue1.py to week6/queue1.py",
+          "date": "2026-10-08T08:14:58Z"
+        },
+        {
+          "sha": "2beb72e",
+          "message": "Rename week6/stack.py to queue1.py",
+          "date": "2026-10-08T08:14:06Z"
+        },
+        {
+          "sha": "9891314",
+          "message": "Add files via upload",
+          "date": "2026-10-08T07:58:33Z"
+        },
+        {
+          "sha": "9602f06",
+          "message": "Add files via upload",
+          "date": "2026-09-23T18:38:20Z"
+        },
+        {
+          "sha": "c4d08cb",
+          "message": "Add files via upload",
+          "date": "2026-09-23T18:37:37Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "# \ud83d\udcbb Data Structures & Algorithms Lab\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white\" />\n  <img src=\"https://img.shields.io/badge/Subject-DSA-orange?style=for-the-badge\" />\n  <img src=\"https://img.shields.io/badge/Status-Completed%20Practical%20Work-success?style=for-the-badge\" />\n</p>\n\n<p align=\"center\">\n  <b>Learning. Implementing. Understanding. Improving.</b>\n</p>\n\n---\n\n## \ud83d\udccc About This Repository\n\nWelcome to my **Data Structures and Algorithms Laboratory Repository**.\n\nThis repository documents my practical learning journey throughout the DSA laboratory course. It contains weekly programming exercises and implementations designed to strengthen my understanding of fundamental data structures, algorithms, problem-solving techniques, and their practical applications.\n\nRather than simply writing programs to obtain outputs, my objective is to understand how different data structures operate, how algorithms solve computational problems, and how implementation choices influence efficiency.\n\nEach week's work is organized into dedicated folders to maintain a structured and accessible record of practical learning.\n\n## \ud83c\udfaf Learning Objectives\n\n* Understand fundamental data structures and their operations.\n* Develop logical thinking and algorithmic problem-solving skills.\n* Implement data structures using Python.\n* Understand searching, sorting, insertion, deletion, and traversal techniques.\n* Explore different approaches to hashing and collision resolution.\n* Analyze algorithm performance and computational complexity.\n* Write structured, readable, and maintainable programs.\n\n## \ud83d\udcda Repository Structure\n\n```text\nlab_dsa/\n\u2502\n\u251c\u2500\u2500 week1/\n\u251c\u2500\u2500 week2/\n\u251c\u2500\u2500 week3/\n\u251c\u2500\u2500 week4/\n\u251c\u2500\u2500 week5/\n\u2502\n\u251c\u2500\u2500 WEEK 6/\n\u251c\u2500\u2500 WEEK 7/\n\u251c\u2500\u2500 WEEK 8/\n\u251c\u2500\u2500 WEEK 9/\n\u251c\u2500\u2500 WEEK 10/\n\u2502\n\u251c\u2500\u2500 AV.SC.U4CSE25013.pdf\n\u2502\n\u2514\u2500\u2500 README.md\n```\n\n## \ud83e\udde0 Key Concepts & Implementations\n\nThe practical work covers important concepts in Data Structures and Algorithms, including:\n\n| Category            | Concepts                                       |\n| ------------------- | ---------------------------------------------- |\n| Trees               | Binary Trees and their representations         |\n| Binary Search Trees | Searching, Insertion and Deletion              |\n| AVL Trees           | Self-balancing binary search trees             |\n| Hashing             | Hash functions and collision resolution        |\n| Separate Chaining   | Collision handling using linked lists          |\n| Linear Probing      | Open addressing technique                      |\n| Quadratic Probing   | Collision resolution using quadratic intervals |\n\n## \u2699\ufe0f Technologies Used\n\n* **Programming Language:** Python\n* **Development Environment:** Python IDLE / Code Editor\n* **Version Control:** Git\n* **Repository Hosting:** GitHub\n\n## \ud83d\udcc8 My Approach to Learning\n\nMy approach to every laboratory exercise is based on three important steps:\n\n1. **Understand:** Identify the problem, its requirements, and the underlying data structure or algorithm.\n2. **Implement:** Develop the solution and test it with appropriate inputs.\n3. **Analyze:** Understand the execution, identify possible errors, and evaluate the efficiency of the implementation.\n\nThis approach helps me connect theoretical concepts with practical programming experience.\n\n## \ud83d\ude80 Running the Programs\n\n1. Clone this repository:\n\n   ```bash\n   git clone https://github.com/sreehaasbvs-rgb/lab_dsa.git\n   ```\n\n2. Navigate to the repository:\n\n   ```bash\n   cd lab_dsa\n   ```\n\n3. Open the required weekly folder.\n\n4. Execute the Python program:\n\n   ```bash\n   python filename.py\n   ```\n\n## \ud83c\udf93 Academic Information\n\n| Detail               | Information                               |\n| -------------------- | ----------------------------------------- |\n| Student Name         | Sreehaas B.V.S                            |\n| Roll Number          | CSE25013                                  |\n| Course               | B.Tech \u2013"
+      }
+    },
+    {
+      "name": "C_lab",
+      "html_url": "https://github.com/sreehaasbvs-rgb/C_lab",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-08-10T09:15:51Z",
+      "updated_at": "2026-10-06T08:08:34Z",
+      "pushed_at": "2026-08-17T09:28:27Z",
+      "default_branch": "main",
+      "languages": {
+        "C": 20567,
+        "Python": 757
+      },
+      "files": [
+        "10.c",
+        "10.exe",
+        "10.o",
+        "11.c",
+        "11.exe",
+        "11.o",
+        "12.c",
+        "12.exe",
+        "12.o",
+        "13.c",
+        "13.exe",
+        "13.o",
+        "8.c",
+        "8.exe",
+        "8.o",
+        "9.c",
+        "9.exe",
+        "9.o",
+        "lab1/1.c",
+        "lab1/1.exe",
+        "lab1/1.o",
+        "lab1/10.c",
+        "lab1/10.exe",
+        "lab1/10.o",
+        "lab1/11.c",
+        "lab1/11.exe",
+        "lab1/11.o",
+        "lab1/12.c",
+        "lab1/12.exe",
+        "lab1/12.o",
+        "lab1/13.c",
+        "lab1/13.exe",
+        "lab1/13.o",
+        "lab1/14.c",
+        "lab1/14.exe",
+        "lab1/14.o",
+        "lab1/15.c",
+        "lab1/15.exe",
+        "lab1/15.o",
+        "lab1/16.c",
+        "lab1/16.exe",
+        "lab1/16.o",
+        "lab1/17.c",
+        "lab1/17.exe",
+        "lab1/17.o",
+        "lab1/18.c",
+        "lab1/18.exe",
+        "lab1/18.o",
+        "lab1/19.c",
+        "lab1/19.exe",
+        "lab1/19.o",
+        "lab1/2.c",
+        "lab1/2.exe",
+        "lab1/2.o",
+        "lab1/20.c",
+        "lab1/20.exe",
+        "lab1/20.o",
+        "lab1/21.c",
+        "lab1/21.exe",
+        "lab1/21.o",
+        "lab1/22.c",
+        "lab1/22.exe",
+        "lab1/22.o",
+        "lab1/23.c",
+        "lab1/23.exe",
+        "lab1/23.o",
+        "lab1/24.c",
+        "lab1/24.exe",
+        "lab1/24.o",
+        "lab1/25.c",
+        "lab1/25.exe",
+        "lab1/25.o",
+        "lab1/26.c",
+        "lab1/26.exe",
+        "lab1/26.o",
+        "lab1/27.c",
+        "lab1/27.exe",
+        "lab1/27.o",
+        "lab1/28.c",
+        "lab1/28.exe",
+        "lab1/28.o",
+        "lab1/29.c",
+        "lab1/29.exe",
+        "lab1/29.o",
+        "lab1/3.c",
+        "lab1/3.exe",
+        "lab1/3.o",
+        "lab1/30.c",
+        "lab1/30.exe",
+        "lab1/30.o",
+        "lab1/4.c",
+        "lab1/4.exe",
+        "lab1/4.o",
+        "lab1/5.c",
+        "lab1/5.exe",
+        "lab1/5.o",
+        "lab1/6.c",
+        "lab1/6.exe",
+        "lab1/6.o",
+        "lab1/7.c",
+        "lab1/7.exe",
+        "lab1/7.o",
+        "lab1/8.c",
+        "lab1/8.exe",
+        "lab1/8.o",
+        "lab1/9.c",
+        "lab1/9.exe",
+        "lab1/9.o",
+        "lab2/1.c",
+        "lab2/1.exe",
+        "lab2/1.o",
+        "lab2/2.c",
+        "lab2/2.exe",
+        "lab2/2.o",
+        "lab2/3.c",
+        "lab2/3.exe",
+        "lab2/3.h",
+        "lab2/3.o",
+        "lab2/4.c",
+        "lab2/4.exe",
+        "lab2/4.o",
+        "lab2/5.c",
+        "lab2/5.exe",
+        "lab2/5.o",
+        "lab2/lab1.c",
+        "lab2/lab1.exe",
+        "lab2/lab1.o",
+        "lab2/lab2.c",
+        "lab2/lab2.exe",
+        "lab2/lab2.o",
+        "lab2/place_01.py",
+        "lab2/q.c",
+        "lab2/q.exe",
+        "lab2/q.o",
+        "lab2/q1.c",
+        "lab2/q1.exe",
+        "lab2/q1.o",
+        "lab2/q2.c",
+        "lab2/q2.exe",
+        "lab2/q2.o",
+        "lab2/q3.c",
+        "lab2/q3.exe",
+        "lab2/q3.o",
+        "lab2/q4.c",
+        "lab2/q5.1.c",
+        "lab2/q5.1.exe",
+        "lab2/q5.1.o",
+        "lab2/q5.c",
+        "lab2/q5.exe",
+        "lab2/q5.o"
+      ],
+      "commits": [
+        {
+          "sha": "da0a793",
+          "message": "Add files via upload",
+          "date": "2026-08-17T09:28:25Z"
+        },
+        {
+          "sha": "136084e",
+          "message": "Add files via upload",
+          "date": "2026-08-10T09:21:39Z"
+        },
+        {
+          "sha": "61bd332",
+          "message": "Add files via upload",
+          "date": "2026-08-10T09:19:23Z"
+        }
+      ],
+      "manifests": {}
+    },
+    {
+      "name": "t2",
+      "html_url": "https://github.com/sreehaasbvs-rgb/t2",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-06-01T11:38:53Z",
+      "updated_at": "2026-06-01T11:44:20Z",
+      "pushed_at": "2026-06-01T11:44:16Z",
+      "default_branch": "main",
+      "languages": {
+        "HTML": 78346,
+        "CSS": 58129,
+        "JavaScript": 15777
+      },
+      "files": [
+        "README.md",
+        "camp.jpg",
+        "campus_hero.png",
+        "clubs_activities.png",
+        "hostel_life.png",
+        "index.html",
+        "script.js",
+        "student_lab.png",
+        "style.css",
+        "tools_resources.png"
+      ],
+      "commits": [
+        {
+          "sha": "c2fc15d",
+          "message": "Add files via upload",
+          "date": "2026-06-01T11:44:13Z"
+        },
+        {
+          "sha": "f370aad",
+          "message": "Initial commit",
+          "date": "2026-06-01T11:41:19Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "# t2"
+      }
+    },
+    {
+      "name": "task",
+      "html_url": "https://github.com/sreehaasbvs-rgb/task",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-06-01T06:30:55Z",
+      "updated_at": "2026-06-01T08:12:15Z",
+      "pushed_at": "2026-06-01T08:12:10Z",
+      "default_branch": "main",
+      "languages": {
+        "HTML": 70680,
+        "CSS": 53577,
+        "JavaScript": 15160
+      },
+      "files": [
+        "README.md",
+        "camp.jpg",
+        "campus_hero.png",
+        "clubs_activities.png",
+        "hostel_life.png",
+        "index.html",
+        "script.js",
+        "student_lab.png",
+        "style.css",
+        "tools_resources.png"
+      ],
+      "commits": [
+        {
+          "sha": "5566b27",
+          "message": "Replace campus_hero.png with camp.jpg",
+          "date": "2026-06-01T08:12:10Z"
+        },
+        {
+          "sha": "ff81b85",
+          "message": "Add files via upload",
+          "date": "2026-06-01T06:40:02Z"
+        },
+        {
+          "sha": "857a9ee",
+          "message": "Initial commit",
+          "date": "2026-06-01T06:31:24Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "# task"
+      }
+    },
+    {
+      "name": "User-Interface-Designing-Project",
+      "html_url": "https://github.com/sreehaasbvs-rgb/User-Interface-Designing-Project",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-05-14T10:12:47Z",
+      "updated_at": "2026-05-29T02:58:46Z",
+      "pushed_at": "2026-05-29T02:58:42Z",
+      "default_branch": "main",
+      "languages": {
+        "HTML": 25419
+      },
+      "files": [
+        "Project_Report_BVS_Sreehaas_1.docx",
+        "README.md",
+        "img.jpg",
+        "img1.jpg",
+        "img10.jpg",
+        "img11.jpg",
+        "img12.jpg",
+        "img2.jpg",
+        "img3.jpg",
+        "img4.jpg",
+        "img5.jpg",
+        "img6.jpg",
+        "img7.jpg",
+        "img8.jpg",
+        "img9.jpg",
+        "txt.html"
+      ],
+      "commits": [
+        {
+          "sha": "5813202",
+          "message": "Update README.md",
+          "date": "2026-05-29T02:58:42Z"
+        },
+        {
+          "sha": "cf2f08d",
+          "message": "Add files via upload",
+          "date": "2026-05-29T02:56:57Z"
+        },
+        {
+          "sha": "0b40736",
+          "message": "Delete Project_Report_BVS_Sreehaas_1.docx",
+          "date": "2026-05-29T02:56:02Z"
+        },
+        {
+          "sha": "4cdb68a",
+          "message": "Update txt.html",
+          "date": "2026-05-28T16:03:25Z"
+        },
+        {
+          "sha": "f7738d7",
+          "message": "Delete starbucks_clone.html",
+          "date": "2026-05-28T15:47:33Z"
+        },
+        {
+          "sha": "797b0bf",
+          "message": "Add files via upload",
+          "date": "2026-05-14T10:14:39Z"
+        },
+        {
+          "sha": "38c20fc",
+          "message": "Update README with project overview and features",
+          "date": "2026-05-14T10:13:17Z"
+        },
+        {
+          "sha": "09442f9",
+          "message": "Initial commit",
+          "date": "2026-05-14T10:12:48Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "# User-Interface-Designing-Project\n# \u2615 Coffee Shop Web Application\n\nA responsive coffee shop landing page built with HTML, CSS, and Vanilla JavaScript \u2014 inspired by real-world platforms like Starbucks.\n\n> **Student:** BVS Sreehaas &nbsp;|&nbsp; **Roll No:** AV.SC.U4CSE25013 &nbsp;|&nbsp; **Section:** CSE-A\n\n---\n\n## Features\n\n- Dynamic menu rendering with category filtering\n- Rewards system with promo code validation\n- Store locator with interactive Leaflet.js map\n- Real-time store search by city or area\n- Feedback form with JS validation\n\n## Tech Stack\n\n`HTML5` &nbsp; `CSS3` &nbsp; `Vanilla JavaScript` &nbsp; `Leaflet.js`\n\n## How to Run\n\n```bash\n# Just open txt.html in any browser \u2014 no setup needed\n```\n\nOr use **VS Code Live Server** for hot reload.\n\n## Project Structure\n\n```\n-Project Documentation\n-Images\n-txt.html\n```\n\n---\n\n*UI Design Project \u2014 CSE Dept*\n"
+      }
+    },
+    {
+      "name": "tictactoe",
+      "html_url": "https://github.com/sreehaasbvs-rgb/tictactoe",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "language": "Java",
+      "topics": [],
+      "created_at": "2026-01-28T12:55:17Z",
+      "updated_at": "2026-01-28T12:58:44Z",
+      "pushed_at": "2026-01-28T12:58:40Z",
+      "default_branch": "main",
+      "languages": {
+        "Java": 4114
+      },
+      "files": [
+        "README.md",
+        "tictactoe.java"
+      ],
+      "commits": [
+        {
+          "sha": "65020e8",
+          "message": "Add files via upload",
+          "date": "2026-01-28T12:58:40Z"
+        },
+        {
+          "sha": "a9df4c9",
+          "message": "Initial commit",
+          "date": "2026-01-28T12:55:18Z"
+        }
+      ],
+      "manifests": {
+        "README.md": "# tictactoe",
+        "tictactoe.java": "// Tic Tac Toe Game\r\nimport java.util.Scanner;\r\n\r\npublic class tictactoe {\r\n\r\n    static char[][] board = {\r\n        {' ', ' ', ' '},\r\n        {' ', ' ', ' '},\r\n        {' ', ' ', ' '}\r\n    };//declares the table the global variable \r\n\r\n    static Scanner sc = new Scanner(System.in);//global scanner\r\n//function to printboard \r\n    static void printBoard() {\r\n        System.out.println(\"\\nBoard:\");\r\n        for (int i = 0; i < 3; i++) {\r\n            System.out.println(board[i][0] + \" | \" + board[i][1] + \" | \" + board[i][2]);\r\n            if (i < 2) System.out.println(\"--+---+--\");\r\n        }\r\n    }\r\n//function to select the position \r\n    static void selection(char symbol) {\r\n        int row, col;\r\n//infinite loop used because to give another chance over invalid input\r\n        while (true) {\r\n            System.out.print(\"Enter row (0-2): \");\r\n            row = sc.nextInt();//taking input row\r\n            System.out.print(\"Enter column (0-2): \");\r\n            col = sc.nextInt();//taking input column\r\n//checking for validity of the position \r\n            if (row >= 0 && row <= 2 && col >= 0 && col <= 2 && board[row][col] == ' ') {\r\n                board[row][col] = symbol;\r\n                break;//breaks the loop if correct input is given \r\n            } \r\n            //another chance for wrong input\r\n            else {\r\n                System.out.println(\"Invalid move! Try again.\");\r\n            }\r\n        }\r\n    }\r\n//checking for the win\r\n    static boolean win(char s) {\r\n        for (int i = 0; i < 3; i++) {\r\n            if (board[i][0] == s && board[i][1] == s && board[i][2] == s)//checking for row similarity \r\n                return true;\r\n\r\n            if (board[0][i] == s && board[1][i] == s && board[2][i] == s)//checking column similarity\r\n                return true;\r\n        }\r\n//checking diagonal similarity\r\n        if (board[0][0] == s && board[1][1] == s && board[2][2] == s)\r\n            return true;\r\n\r\n        else if (board[0][2] == s && board[1][1] == s && board[2][0] == s)\r\n            return true;\r\n        return false;//if none of them satisfies goes to next chance \r\n    }\r\n\r\n    //main code\r\n    public static void main(String[] args) {\r\n\r\n        System.out.println(\"Hello! This is a two-player Tic-Tac-Toe game\");\r\n        System.out.print(\"Press 1 to start or 0 to exit: \");\r\n        int choice = sc.nextInt();//taking choice from the users\r\n\r\n        if (choice == 0) {\r\n            System.out.println(\"Game exited.\");\r\n            return;//exited from the code\r\n        }\r\n\r\n        sc.nextLine();\r\n\r\n        System.out.print(\"Enter Player 1 name (X): \");\r\n        String name1 = sc.nextLine();//name of player1\r\n\r\n        System.out.print(\"Enter Player 2 name (O): \");\r\n        String name2 = sc.nextLine();//name of player2\r\n\r\n        boolean isGame = true;//tells that still the game is on\r\n        int turn = 0;// calculate the number of turns \r\n\r\n        while (isGame && turn < 9) {\r\n            printBoard();//prints the board\r\n\r\n            if (turn % 2 == 0) {                        //allows the player 1 to choose input\r\n                System.out.println(name1 + \"'s turn (X)\");\r\n                selection('X');\r\n                if (win('X')) {                        //checking of win for player 1\r\n                    printBoard();\r\n                    System.out.println(name1 + \" won the game \ud83c\udf89\");\r\n                    break;\r\n                }\r\n            } else {                                   //allows the player 2 to choose input\r\n                System.out.println(name2 + \"'s turn (O)\");\r\n                selection('O');\r\n                if (win('O')) {                       //checking of win for player 2\r\n                    printBoard();\r\n                    System.out.println(name2 + \" won the game \ud83c\udf89\");\r\n                    break;\r\n                }\r\n            }\r\n            turn++;\r\n        }\r\n\r\n        if (turn == 9) {            //dosen't allow more than 9 turns \r\n            printBoard();\r\n       "
+      }
+    },
+    {
+      "name": "self-intro",
+      "html_url": "https://github.com/sreehaasbvs-rgb/self-intro",
+      "description": null,
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-01-22T16:41:00Z",
+      "updated_at": "2026-01-22T16:47:30Z",
+      "pushed_at": "2026-01-22T16:47:26Z",
+      "default_branch": "main",
+      "languages": {
+        "HTML": 5955
+      },
+      "files": [
+        "index.html"
+      ],
+      "commits": [
+        {
+          "sha": "93c0c33",
+          "message": "Fix HTML encoding issues in index.html",
+          "date": "2026-01-22T16:47:26Z"
+        },
+        {
+          "sha": "04513f8",
+          "message": "Update and rename self.html to index.html",
+          "date": "2026-01-22T16:44:50Z"
+        },
+        {
+          "sha": "981e4eb",
+          "message": "Add files via upload",
+          "date": "2026-01-22T16:42:13Z"
+        }
+      ],
+      "manifests": {}
+    },
+    {
+      "name": "Game-using-java",
+      "html_url": "https://github.com/sreehaasbvs-rgb/Game-using-java",
+      "description": "This is program for the child hood game rock paper and scissor using java core concepts used in this are Math.random() and scanner module for taking input from user and looping concept to declare the win or lost or draw by analyzing user input and input from Math.random()",
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "Java",
+      "topics": [],
+      "created_at": "2026-01-22T10:57:53Z",
+      "updated_at": "2026-01-22T11:04:54Z",
+      "pushed_at": "2026-01-22T11:04:50Z",
+      "default_branch": "main",
+      "languages": {
+        "Java": 2258
+      },
+      "files": [
+        "Game.java",
+        "README.md"
+      ],
+      "commits": [
+        {
+          "sha": "1d57f7d",
+          "message": "Update Game.java",
+          "date": "2026-01-22T11:04:50Z"
+        },
+        {
+          "sha": "4355fa6",
+          "message": "Add files via upload",
+          "date": "2026-01-22T10:59:42Z"
+        },
+        {
+          "sha": "84b1456",
+          "message": "Initial commit",
+          "date": "2026-01-22T10:58:26Z"
+        }
+      ],
+      "manifests": {
+        "Game.java": "import java.util.Scanner;\r\npublic class Game{\r\n    public static void main(String[] args){\r\n        int t=0;//to count number of ties\r\n        int w=0;//to count number of wins\r\n        int l=0;//to count number of losses\r\n        while (true){\r\n            int n = (int)(Math.random()*3);//to generate a random number\r\n            Scanner take = new Scanner(System.in);\r\n            System.out.println(\"Get me your response:\");\r\n            System.out.println(\"0.For rock\");\r\n            System.out.println(\"1.For paper\");\r\n            System.out.println(\"2.For sicssor\");\r\n            System.out.println(\"3.To exit\");\r\n            int x = take.nextInt();//taking input from player\r\n            if(x>3){\r\n                System.out.println(\"Try again wrong input\");\r\n            }\r\n            else if(x==3){\r\n                System.out.println(\"THANK YOU FOR PLAYING\");\r\n                System.out.println(\"YOUR RESULT:\");\r\n                System.out.println(\"wins: \"+w+\" looses \"+l+\" Draws \"+t);\r\n                break;\r\n            }\r\n            else{\r\n                if(n==x){\r\n                    System.out.println(\"Tie\");\r\n                    t++;\r\n                }else if(x==0){\r\n                    if(n==1){\r\n                        System.out.println(\"You loose against paper\");\r\n                        l++;\r\n                    }\r\n                    else{\r\n                        System.out.println(\"You won against sicssor\");\r\n                        w++;\r\n                    }\r\n                }\r\n                else if(x==1){\r\n                    if(n==0){\r\n                        System.out.println(\"You won against rock\");\r\n                        w++;\r\n                    }\r\n                    else{\r\n                        System.out.println(\"You lost against sicssor\");\r\n                        l++;\r\n                    }\r\n                }\r\n                else{\r\n                    if(n==0){\r\n                        System.out.println(\"You lost against rock\");\r\n                        l++;\r\n                    }\r\n                    else{\r\n                        System.out.println(\"You won against paper\");\r\n                        w++;\r\n                    }\r\n                }\r\n            }\r\n        }\r\n    }\r\n}\r\n",
+        "README.md": "# Game-using-java\nThis is program for the child hood game rock paper and scissor using java core concepts used in this are Math.random() and scanner module for taking input from user and looping concept to declare the win or lost or draw by analyzing user input and input from Math.random()\n"
+      }
+    },
+    {
+      "name": "my_python_project",
+      "html_url": "https://github.com/sreehaasbvs-rgb/my_python_project",
+      "description": "This is python code for number guessing game using getpass module which allows the 1st user to hide their number and the input number will not be visible to 2nd user. By using find_number function the 2nd user can get to know wether the number they given are low to target given or high to target given ",
+      "homepage": null,
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-01-17T03:57:00Z",
+      "updated_at": "2026-01-17T03:59:26Z",
+      "pushed_at": "2026-01-17T03:59:22Z",
+      "default_branch": "main",
+      "languages": {
+        "Python": 963
+      },
+      "files": [
+        "game.py"
+      ],
+      "commits": [
+        {
+          "sha": "4c21410",
+          "message": "Add files via upload",
+          "date": "2026-01-17T03:59:22Z"
+        }
+      ],
+      "manifests": {
+        "game.py": "#number finding game\r\nwhile True:\r\n    def find_number():  \r\n        if num>target:\r\n            print(\"Too high!\")\r\n            return True\r\n        elif num<target:\r\n            print(\"Too low!\")\r\n            return True\r\n        else:\r\n            print(\"Congratulations! You've found the number!\")\r\n            return False\r\n    import getpass\r\n    print(\"Welcome to the Number Finding Game!\") #1st player gameplay\r\n    tar = getpass.getpass(\"Enter the target number (1-100): \")\r\n    target = int(tar)\r\n    print(\"The target number has been set.\") #2nd player gameplay\r\n    print(\"Try to find the number between 1 and 100.\")\r\n    num = int(input(\"Guess the number: \"))\r\n    if not find_number():\r\n        break\r\n    while find_number():\r\n        num = int(input(\"Guess the number: \"))\r\n    play_again = input(\"Do you want to play again? (yes/no): \").strip().lower()\r\n    if play_again != 'yes':\r\n        print(\"Thank you for playing! Goodbye!\")\r\n        break"
+      }
+    }
+  ],
+  "contributions": {
+    "total_text": "104",
+    "days_count": 365,
+    "days": [
+      {
+        "date": "2025-12-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2025-12-31",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-17",
+        "level": 1,
+        "count": 2
+      },
+      {
+        "date": "2026-01-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-22",
+        "level": 3,
+        "count": 8
+      },
+      {
+        "date": "2026-01-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-28",
+        "level": 2,
+        "count": 4
+      },
+      {
+        "date": "2026-01-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-01-31",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-25",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-02-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-02-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-03-31",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-04-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-14",
+        "level": 2,
+        "count": 4
+      },
+      {
+        "date": "2026-05-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-28",
+        "level": 1,
+        "count": 2
+      },
+      {
+        "date": "2026-05-29",
+        "level": 1,
+        "count": 3
+      },
+      {
+        "date": "2026-05-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-05-31",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-01",
+        "level": 2,
+        "count": 7
+      },
+      {
+        "date": "2026-06-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-06-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-03",
+        "level": 2,
+        "count": 4
+      },
+      {
+        "date": "2026-07-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-23",
+        "level": 1,
+        "count": 3
+      },
+      {
+        "date": "2026-07-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-07-30",
+        "level": 2,
+        "count": 4
+      },
+      {
+        "date": "2026-07-31",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-06",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-08-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-10",
+        "level": 1,
+        "count": 3
+      },
+      {
+        "date": "2026-08-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-13",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-08-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-17",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-08-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-27",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-08-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-08-31",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-13",
+        "level": 3,
+        "count": 8
+      },
+      {
+        "date": "2026-09-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-24",
+        "level": 2,
+        "count": 5
+      },
+      {
+        "date": "2026-09-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-09-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-02",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-08",
+        "level": 1,
+        "count": 3
+      },
+      {
+        "date": "2026-10-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-10-31",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-02",
+        "level": 2,
+        "count": 5
+      },
+      {
+        "date": "2026-11-03",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-12",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-13",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-21",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "level": 2,
+        "count": 6
+      },
+      {
+        "date": "2026-12-03",
+        "level": 1,
+        "count": 2
+      },
+      {
+        "date": "2026-12-04",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-05",
+        "level": 1,
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-12-07",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "level": 1,
+        "count": 3
+      },
+      {
+        "date": "2026-12-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-12",
+        "level": 4,
+        "count": 15
+      },
+      {
+        "date": "2026-12-13",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-12-14",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-15",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-18",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "level": 1,
+        "count": 3
+      }
+    ]
+  }
+}
